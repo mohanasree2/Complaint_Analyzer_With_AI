@@ -5,7 +5,7 @@ estimates severity, and recommends an appropriate action.
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 complaint_analyzer/
@@ -23,7 +23,7 @@ complaint_analyzer/
 
 ---
 
-## ⚙️ How the System Works (Flow)
+##  How the System Works (Flow)
 
 ```
 User types complaint
@@ -39,7 +39,7 @@ User types complaint
 
 ---
 
-## 🚀 Setup Instructions (Step by Step)
+##  Setup Instructions (Step by Step)
 
 ### Step 1 — Get a Free Gemini API Key
 1. Go to https://aistudio.google.com/app/apikey
@@ -75,7 +75,7 @@ This runs 5 test complaints and prints results to the terminal.
 
 ---
 
-## 📤 Output Schema
+##  Output Schema
 
 The AI always returns data in this exact structure:
 
@@ -97,7 +97,7 @@ The AI always returns data in this exact structure:
 
 ---
 
-## 🧪 Test Cases
+##  Test Cases
 
 | Complaint Type              | Expected Severity |
 |-----------------------------|-------------------|
@@ -109,7 +109,7 @@ The AI always returns data in this exact structure:
 
 ---
 
-## ☁️ Deployment (Streamlit Cloud or HuggingFace)
+##  Deployment (Streamlit Cloud or HuggingFace)
 
 1. Push this project to a GitHub repository
 2. Go to https://streamlit.io/cloud and sign in or go to https://huggingface.co/ for Hugging Face
@@ -125,7 +125,7 @@ The AI always returns data in this exact structure:
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology              | Purpose                                  |
 |-------------------------|------------------------------------------|
