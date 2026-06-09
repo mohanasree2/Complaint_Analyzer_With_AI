@@ -134,3 +134,6 @@ The AI always returns data in this exact structure:
 | python-dotenv           | Secure API key management                |
 | Streamlit               | Web UI framework                         |
 | Python 3.9+             | Programming language                     |
+
+
+Hugging Face link of project deployment : https://huggingface.co/spaces/Mohanasree-2/Complaint_Analyzer_With_AI
